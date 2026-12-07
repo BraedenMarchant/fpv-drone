@@ -20,7 +20,6 @@ A first build to learn the full FPV system before designing my own electronics. 
 
 <p align="center">
   <img src="images/gen1-soldering-1.jpg" width="32%" alt="Soldering motors to the flight controller">
-  <img src="images/gen1-soldering-2.jpg" width="32%" alt="Flight controller wiring">
   <img src="images/gen1-frame-slicer.jpg" width="32%" alt="Frame in the slicer">
 </p>
 
